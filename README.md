@@ -71,7 +71,7 @@ Cada carpeta de `notebooks/` contiene `mlp_0`, `mlp_1`, `mlp_profundo` y `cnn_le
 ## Cómo reproducirlo
 
 ```bash
-git clone https://github.com/<usuario>/prediccion-conforme-redes-neuronales.git
+git clone https://github.com/andreeeesss/prediccion-conforme-redes-neuronales.git
 cd prediccion-conforme-redes-neuronales
 pip install -r requirements.txt
 jupyter notebook

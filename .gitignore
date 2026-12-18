@@ -1,0 +1,19 @@
+# Datos descargados (MNIST se descarga automáticamente)
+data/
+MNIST/
+content/
+
+# Resultados generados al ejecutar los cuadernos
+resultados/
+*.json
+
+# Python y Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Sistema
+.DS_Store
+Thumbs.db
